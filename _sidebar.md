@@ -1,1 +1,1 @@
-Tests will be defined here
+Tests will be defined [test](https://github.com/nanosch/condinero/wiki/login)
