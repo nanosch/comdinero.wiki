@@ -8,13 +8,13 @@ While logged in, the user can access to the Pages *Balance-Page*, *BalanceDetail
 ##Login-Page
 Standard Login Page
 
-[[Condinero/Menu.png]]
+[[Condinero/Login.png]]
 
 
 ##Registration-Page
 Standard Registration Page (only @convidera.com Mails are allowed with double opt-in)
 
-[[Condinero/Menu.png]]
+[[Condinero/Registration.png]]
 
 
 ##Balance-Page
@@ -27,7 +27,7 @@ On the Balance Page, the user can see his current Account Balance. Furthermore h
 
 In addition the Button "Show details" links to *BalanceDetailed-Page*
 
-[[Condinero/Menu.png]]
+[[Condinero/Balance standard.png]]
 
 
 ##BalanceDetailed-Page
@@ -41,7 +41,7 @@ On the *Balance-Page*, the user can see his current Account Balance. Furthermore
 
 The selected Month can be changed via Dropdown (Last 12 Months from current Date are available in Checkbox)
 
-[[Condinero/Menu.png]]
+[[Condinero/Balance detailed.png]]
 
 
 ##SendMoney-Page
