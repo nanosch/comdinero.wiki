@@ -1,10 +1,15 @@
 ####Menu
 While not logged in, the user can only access the Pages *Login-Page* and *Registration-Page*
 While logged in, the user can access to the Pages *Balance-Page*, *BalanceDetailed-Page*, *SendMoney-Page* and *Profile-Page*
+
+
+
 ####Login-Page
 Standard Login Page
+
 ####Registration-Page
 Standard Registration Page (only @convidera.com Mails are allowed with double opt-in)
+
 ####Balance-Page
 On the Balance Page, the user can see his current Account Balance. Furthermore he can see the last 5 Transactions (outgoing and incoming) with the following information:
 
