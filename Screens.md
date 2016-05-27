@@ -1,7 +1,9 @@
 ##Menu
 While not logged in, the user can only access the Pages *Login-Page* and *Registration-Page*
-While logged in, the user can access to the Pages *Balance-Page*, *BalanceDetailed-Page*, *SendMoney-Page* and *Profile-Page*
+While logged in, the user can access to the Pages *Balance-Page*, *BalanceDetailed-Page*, *SendMoney-Page* and *Profile-Page*.
+
 [[Condinero/Menu.png]]
+
 
 ##Login-Page
 Standard Login Page
