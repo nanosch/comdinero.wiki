@@ -8,7 +8,7 @@ Step 1: Search with Ajax Search through all UserEmails and select one Emailadres
 
 [[Condinero/Send Money Step 1.png]]
 
-Step 2: Choose Amount to send. This amount cannot be higher than current balance of User
+Step 2: Choose Amount to send. This amount cannot be higher than current balance of User. (Optional Add text message. Max 50 Spaces)
 
 [[Condinero/Send Money Step 2.png]]
 
