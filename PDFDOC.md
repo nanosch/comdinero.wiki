@@ -1,1 +1,0 @@
-[[Condinero/Condinero.pdf]]
