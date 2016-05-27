@@ -3,3 +3,5 @@ They can see their balance sheet and can send Condeneros to other members of the
 
 What are Condineros?
 Condineros are a virtual currency. Condineros are decimals and are shown all over the system with two significant numbers.
+
+Check Out the Wiki and see Condinero/Condinero.pdf for clickable wireframe
